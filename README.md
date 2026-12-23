@@ -48,7 +48,7 @@ streamlit run app.py
 
 ## 🌐 Live Demo
 
-*(Paste your Streamlit Community Cloud URL here after deploying.)*
+*(https://heart-attack-predictor-01.streamlit.app/)*
 
 ## Note
 
